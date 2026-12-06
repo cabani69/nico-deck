@@ -1,0 +1,36 @@
+NICO DECK — Panel táctil de accesos rápidos para Windows
+=========================================================
+
+INSTALACIÓN (1 minuto, sin permisos de administrador)
+-----------------------------------------------------
+1. Haz clic derecho en el archivo ZIP descargado y elige «Extraer todo…».
+   (No ejecutes el instalador desde dentro del ZIP sin extraerlo.)
+2. Abre la carpeta extraída y haz doble clic en «Instalar Nico Deck».
+   - Si Windows muestra «¿Desea ejecutar este archivo?», pulsa «Ejecutar».
+     Aparece porque el archivo se ha descargado de Internet y no está firmado.
+3. Sigue el asistente que se abre en una ventana nueva y pulsa «Instalar».
+4. Nico Deck se abrirá automáticamente. Puedes borrar el ZIP y la carpeta extraída.
+
+VINCULAR EL MÓVIL O TABLET (sin cámara, sin cuentas, sin apps)
+---------------------------------------------------------------
+1. El móvil y el PC deben estar en la misma red Wi-Fi.
+2. En Nico Deck pulsa «Vincular dispositivo».
+3. En el navegador del móvil (Chrome, Safari, Edge…) escribe la dirección que
+   aparece, por ejemplo:  192.168.1.50:39001
+4. Escribe el código de 6 números y acepta la solicitud en el PC.
+
+Más ayuda: carpeta docs del proyecto o el manual de usuario en GitHub.
+
+REQUISITOS
+----------
+- Windows 10 u 11 de 64 bits con Microsoft Edge (incluido en Windows).
+- Móvil o tablet Android, iPhone o iPad con un navegador actual.
+- No necesitas instalar Node.js, Python ni ninguna otra herramienta:
+  Nico Deck incluye todo lo necesario.
+
+DESINSTALAR
+-----------
+Menú Inicio › Nico Deck › Desinstalar Nico Deck, o bien
+Configuración › Aplicaciones › Aplicaciones instaladas › Nico Deck › Desinstalar.
+
+Licencia MIT. Incluye Node.js (licencia MIT, © OpenJS Foundation) e iconos Lucide (ISC).

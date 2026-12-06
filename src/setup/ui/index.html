@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="color-scheme" content="dark" />
+  <title>Instalar Nico Deck</title>
+  <link rel="icon" href="logo.svg" />
+  <link rel="stylesheet" href="wizard.css" />
+  <script defer src="wizard.js"></script>
+</head>
+<body>
+  <main class="wizard">
+    <header class="head">
+      <img src="logo.svg" alt="" width="56" height="56" />
+      <div>
+        <h1>Nico Deck</h1>
+        <p class="muted" id="subtitle">Asistente de instalación</p>
+      </div>
+    </header>
+
+    <section class="step" id="step-welcome" hidden>
+      <h2>Convierte tu móvil en un panel táctil para tu PC</h2>
+      <ul class="features">
+        <li>Botones personalizables para abrir programas, atajos, multimedia y macros.</li>
+        <li>Funciona con Android, iPhone y iPad desde el navegador. Sin cámara, cuentas ni apps.</li>
+        <li>Todo en tu red local: sin Internet, sin suscripciones ni servidores externos.</li>
+      </ul>
+      <p class="muted small">Se instalará para tu usuario en <code id="target"></code>. No se necesitan permisos de administrador.</p>
+      <p class="muted small" id="existing" hidden>Ya hay una versión instalada: se actualizará conservando tus botones y dispositivos.</p>
+      <div class="actions"><button class="btn ghost" data-close>Cancelar</button><button class="btn primary" id="go-options">Siguiente</button></div>
+    </section>
+
+    <section class="step" id="step-options" hidden>
+      <h2>Opciones</h2>
+      <label class="opt"><input type="checkbox" id="o-desktop" checked /> <span><b>Acceso directo en el escritorio</b><small>También se añade siempre al menú Inicio.</small></span></label>
+      <label class="opt"><input type="checkbox" id="o-autostart" checked /> <span><b>Iniciar Nico Deck con Windows</b><small>Arranca en segundo plano (icono junto al reloj) para que el móvil pueda conectarse siempre.</small></span></label>
+      <label class="opt"><input type="checkbox" id="o-firewall" checked /> <span><b>Permitir conexiones del móvil en el firewall</b><small>Windows pedirá tu permiso. La regla solo admite redes privadas y tu red local.</small></span></label>
+      <label class="opt"><input type="checkbox" id="o-launch" checked /> <span><b>Abrir Nico Deck al terminar</b></span></label>
+      <div class="actions"><button class="btn ghost" id="back-welcome">Atrás</button><button class="btn primary" id="do-install">Instalar</button></div>
+    </section>
+
+    <section class="step" id="step-uninstall" hidden>
+      <h2>¿Desinstalar Nico Deck?</h2>
+      <p>Se eliminarán el programa, los accesos directos y el inicio automático.</p>
+      <label class="opt"><input type="checkbox" id="o-keep" checked /> <span><b>Conservar mis botones, perfiles y dispositivos vinculados</b><small>Útil si vas a reinstalar. Desmárcalo para borrarlo todo.</small></span></label>
+      <div class="actions"><button class="btn ghost" data-close>Cancelar</button><button class="btn danger" id="do-uninstall">Desinstalar</button></div>
+    </section>
+
+    <section class="step" id="step-progress" hidden>
+      <h2 id="progress-title">Instalando…</h2>
+      <div class="bar"><div id="bar-fill"></div></div>
+      <p id="progress-step" class="muted"></p>
+    </section>
+
+    <section class="step" id="step-done" hidden>
+      <h2 id="done-title">¡Listo!</h2>
+      <p id="done-text"></p>
+      <ul id="done-log" class="log"></ul>
+      <div class="next" id="next-steps">
+        <b>Siguiente paso:</b> en Nico Deck, pulsa «Vincular dispositivo» y escribe la dirección que aparece en el navegador de tu móvil o tablet.
+      </div>
+      <div class="actions"><button class="btn primary" data-close>Cerrar</button></div>
+    </section>
+
+    <section class="step" id="step-error" hidden>
+      <h2>No se pudo completar</h2>
+      <p id="error-text" class="error"></p>
+      <p class="muted small">Hay un registro detallado en %TEMP%\nicodeck-setup.log</p>
+      <div class="actions"><button class="btn ghost" data-close>Cerrar</button><button class="btn primary" id="retry">Reintentar</button></div>
+    </section>
+  </main>
+</body>
+</html>

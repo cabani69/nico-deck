@@ -1,0 +1,17 @@
+node_modules/
+dist/
+build/cache/
+build/bin/
+*.log
+*.tmp
+.env
+.env.*
+# Datos de usuario que nunca deben publicarse
+config.json
+devices.json
+secrets.json
+backups/
+coverage/
+.vscode/
+.idea/
+Thumbs.db
