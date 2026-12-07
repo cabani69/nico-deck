@@ -31,6 +31,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          gh release view "${{ github.ref_name }}" *> $null
+          if ($LASTEXITCODE -eq 0) { Write-Host "::notice::La release ${{ github.ref_name }} ya existe; no se sustituye."; exit 0 }
           $zip = Get-ChildItem dist/release/*.zip | Select-Object -First 1
           $hash = (Get-Content "$($zip.FullName).sha256").Split(' ')[0]
           $notes = (Get-Content CHANGELOG.md -Raw) + "`n`n**SHA-256** de ``$($zip.Name)``: ``$hash``"

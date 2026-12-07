@@ -48,7 +48,7 @@ npm install
 npm run build        # iconos, verificación del helper C#, proceso principal, panel y móvil
 npm run dev          # ejecuta dist/app/main.js con tu Node local
 npm test             # pruebas unitarias, de integración y del helper real de Windows
-npm run dist         # typecheck + pruebas + build + ZIP distribuible en dist/release/
+npm run dist         # typecheck + build + pruebas + ZIP distribuible en dist/release/
 ```
 
 Arquitectura, seguridad y estructura del código: [docs/TECNICO.md](docs/TECNICO.md). Informe de pruebas: [docs/INFORME_PRUEBAS.md](docs/INFORME_PRUEBAS.md).

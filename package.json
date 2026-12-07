@@ -19,7 +19,7 @@
     "dev": "node dist/app/main.js",
     "test": "vitest run",
     "package": "node scripts/package.mjs",
-    "dist": "npm run typecheck && npm run test && npm run build && npm run package"
+    "dist": "npm run typecheck && npm run build && npm run test && npm run package"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",

@@ -103,7 +103,7 @@ La configuración que recibe el móvil es **reducida**: nombre, icono, colores, 
 ```bash
 npm run build     # iconos (sharp) → check-helper (csc, biblioteca temporal) → main/setup (esbuild) → panel y móvil (vite)
 npm run package   # descarga Node oficial (caché), verifica SHA-256 y firma, monta y comprime el ZIP, genera .sha256
-npm run dist      # typecheck + tests + build + package
+npm run dist      # typecheck + build + tests + package
 ```
 
 La versión de Node incluida se fija en `package.json › nicoDeck.nodeRuntime`. El workflow `release.yml` publica el ZIP y su SHA-256 en GitHub Releases al crear una etiqueta `vX.Y.Z`.
