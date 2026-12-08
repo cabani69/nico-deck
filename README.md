@@ -8,6 +8,8 @@ Android · iPhone · iPad · sin cámara · sin cuentas · sin apps · sin Inter
 
 Nico Deck es una aplicación para Windows 10/11 que muestra en el navegador de tu móvil una cuadrícula de botones totalmente personalizables: abrir programas y juegos, atajos de teclado, control multimedia (Spotify y otros), volumen, bloquear o apagar el PC, macros de varios pasos y, opcionalmente, OBS Studio. Todo funciona en tu red local, sin servidores externos.
 
+> **Última versión: 1.1.0** — [Descargar NicoDeck-v1.1.0-Windows.zip](https://github.com/cabani69/nico-deck/releases/latest/download/NicoDeck-v1.1.0-Windows.zip) · [Novedades](https://github.com/cabani69/nico-deck/releases/latest)
+
 ## Características
 
 - **Editor visual** de botones con arrastrar y soltar, iconos, emojis, imágenes propias e iconos de las apps instaladas.
@@ -22,7 +24,7 @@ Nico Deck es una aplicación para Windows 10/11 que muestra en el navegador de t
 
 ## Instalación (usuarios)
 
-1. Descarga `NicoDeck-v1.0.0-Windows.zip` desde [Releases](../../releases).
+1. Descarga `NicoDeck-v1.1.0-Windows.zip` desde [Releases](../../releases/latest).
 2. Clic derecho › **Extraer todo…** y, en la carpeta extraída, doble clic en **Instalar Nico Deck**.
 3. Sigue el asistente. No necesitas permisos de administrador ni instalar nada más.
 4. En Nico Deck pulsa **Vincular dispositivo** y sigue los pasos en tu móvil.
@@ -30,6 +32,27 @@ Nico Deck es una aplicación para Windows 10/11 que muestra en el navegador de t
 Guía completa: [docs/MANUAL_USUARIO.md](docs/MANUAL_USUARIO.md).
 
 > **Aviso de Windows:** el paquete no está firmado con un certificado de firma de código (es de pago). Al abrir el instalador descargado, Windows puede preguntar «¿Desea ejecutar este archivo?»: pulsa **Ejecutar**. El único ejecutable incluido es el `node.exe` oficial de Node.js, firmado por OpenJS Foundation, por lo que **funciona aunque Smart App Control esté activado**. Puedes comprobar la integridad del ZIP con el hash SHA-256 publicado junto a cada versión.
+
+## Versión gratuita y Nico Deck Pro
+
+| | Gratis | Pro |
+|---|---|---|
+| Perfiles | 4 | Ilimitados |
+| Páginas por perfil | 3 | Ilimitadas |
+| Dispositivos vinculados | 1 | Ilimitados |
+| Pasos por macro | 5 | 50 |
+| OBS Studio | — | ✓ |
+
+La versión gratuita no caduca y cubre el uso habitual. Pro se activa con una clave en **Ajustes › Nico Deck Pro** (funciona sin Internet y sin cuentas).
+
+## Comprar Nico Deck Pro
+
+El pago se realiza por **Revolut**. Muy pronto encontrarás aquí el enlace de pago y el precio.
+
+Cómo funciona:
+1. Pagas con el enlace de Revolut indicando en el concepto tu correo electrónico.
+2. Recibes por correo tu clave de licencia (empieza por `NDPRO-`).
+3. En Nico Deck: **Ajustes › Nico Deck Pro**, pegas la clave y pulsas **Activar Pro**.
 
 ## Requisitos
 
@@ -40,6 +63,10 @@ Guía completa: [docs/MANUAL_USUARIO.md](docs/MANUAL_USUARIO.md).
 | Red | PC y móvil en la misma red local (Wi-Fi o cable). No hace falta Internet ni abrir puertos del router |
 
 Limitaciones reales por plataforma: [docs/COMPATIBILIDAD.md](docs/COMPATIBILIDAD.md).
+
+## Código fuente
+
+El código de este repositorio corresponde a la **versión 1.0.0** (licencia MIT). A partir de la 1.1.0, Nico Deck se distribuye solo como programa compilado y su código es propietario.
 
 ## Desarrollo
 
